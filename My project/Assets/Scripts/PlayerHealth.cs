@@ -3,7 +3,7 @@ using System;
 
 public class PlayerHealth : MonoBehaviour
 {
-    [SerializeField] private int maxHP = 100;
+    [SerializeField] private int maxHP;
     [SerializeField] private int currentHP;
 
     public int CurrentHP => currentHP;
