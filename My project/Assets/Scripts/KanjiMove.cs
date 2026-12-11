@@ -6,6 +6,9 @@ public class KanjiMove : MonoBehaviour
 
     private Vector3 moveDirection;
 
+    [Header("Š¿š‚ÌŒø‰Ê")]
+    [SerializeField] private KanjiEffectData effectData;
+
     public void SetDirection(Vector3 direction)
     {
         moveDirection = direction.normalized;
@@ -25,20 +28,37 @@ public class KanjiMove : MonoBehaviour
         }
     }
 
-    private void OnCollisionEnter(Collision collision)
-{
-    if (!collision.gameObject.CompareTag("Player"))
-        return;
 
-    if (CompareTag("Effect"))
+    private void OnCollisionEnter(Collision collision)
     {
-            GetComponent<PlayerHealth>().TakeDamage(10);
-            // Œø‰Ê‚ğ”­“®‚·‚éˆ—‚ÍŒã‚Å’Ç‰Á
+        if (!collision.gameObject.CompareTag("Player"))
+            return;
+
+        if (CompareTag("Effect"))
+        {
+            PlayerHealth playerHealth =
+                collision.gameObject.GetComponent<PlayerHealth>();
+
+            if (playerHealth == null || effectData == null)
+                return;
+
+            switch (effectData.effectType)
+            {
+                case KanjiEffectType.Heal:
+                    playerHealth.Heal(effectData.effectAmount);
+                    break;
+
+                case KanjiEffectType.Damage:
+                    playerHealth.TakeDamage(effectData.effectAmount);
+                    break;
+            }
+
             Destroy(gameObject);
+        }
+        else if (CompareTag("Obstacle"))
+        {
+            // Á‚³‚¸‚Éc‚·
+        }
     }
-    else if (CompareTag("Obstacle"))
-    {
-        // Á‚³‚¸‚Éc‚·
-    }
-}
+
 }
