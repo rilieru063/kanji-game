@@ -114,3 +114,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KanjiMove
   moveSpeed: 5
+  effectData: {fileID: 11400000, guid: 71aba0e1433f26a4b85ba1e7a247ebaa, type: 2}
