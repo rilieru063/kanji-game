@@ -1203,13 +1203,7 @@ MonoBehaviour:
   spawnInterval: 2
   kanjiPrefabs:
   - {fileID: 6036747146730034621, guid: 899f7cbaa9e356241b293556a5341036, type: 3}
-  - {fileID: 2728865928365545220, guid: 47c8501547c1454429133f8eb360e94b, type: 3}
-  - {fileID: 5582633931055684752, guid: 4edec6db6fb8001449fbb2adcd2e5540, type: 3}
   - {fileID: 7261449637976776106, guid: 8528968dbc43a5140b3915553abbdee5, type: 3}
-  - {fileID: 2882858484533150770, guid: 2a472e5be8676694a8d5da6bde381eed, type: 3}
-  - {fileID: 1011832243960994393, guid: f28bfd44983a1e446b0b7d786f8b8bbb, type: 3}
-  - {fileID: 6567797382269847940, guid: 9ab2f375dc2b2ab489c4acaf2f285b7f, type: 3}
-  - {fileID: 8369223696281355415, guid: 5a35e23fe8d4ca34c86c616db6c61600, type: 3}
   kanjiSpawners:
   - {fileID: 895127246}
   - {fileID: 1638421139}
